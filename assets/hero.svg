@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 240" width="850" height="240" role="img" aria-label="Kos5o4ka Fintech &amp; Local-First Engineering">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="55%" stop-color="#0d1424"/>
+      <stop offset="100%" stop-color="#09131c"/>
+    </linearGradient>
+
+    <radialGradient id="glowEmerald" cx="22%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowCyan" cx="82%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#06b6d4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="35%" stop-color="#34d399"/>
+      <stop offset="65%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+      <animate attributeName="x1" values="0%;-100%;0%" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="200%;100%;200%" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="848" height="238" rx="16"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { r: 4; opacity: 1; }
+        50% { r: 5.5; opacity: 0.65; }
+      }
+      @keyframes pulseRing {
+        0% { r: 4; opacity: 0.7; }
+        100% { r: 12; opacity: 0; }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); opacity: 0.28; }
+        50% { transform: translateY(-6px); opacity: 0.55; }
+      }
+      @keyframes drawCurve {
+        0% { stroke-dashoffset: 1100; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .cursor { animation: blink 1.05s infinite; }
+      .dot-core { animation: pulseDot 2s ease-in-out infinite; }
+      .dot-ring { animation: pulseRing 2s ease-out infinite; }
+      .tag-1 { animation: floatSlow 5.2s ease-in-out infinite; }
+      .tag-2 { animation: floatSlow 6.4s ease-in-out 0.8s infinite; }
+      .tag-3 { animation: floatSlow 5.8s ease-in-out 1.5s infinite; }
+      .tag-4 { animation: floatSlow 6.8s ease-in-out 2.1s infinite; }
+      .tag-5 { animation: floatSlow 5.5s ease-in-out 1.1s infinite; }
+      .tag-6 { animation: floatSlow 6.1s ease-in-out 2.7s infinite; }
+      .curve-draw {
+        stroke-dasharray: 1100;
+        stroke-dashoffset: 1100;
+        animation: drawCurve 2.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+    </style>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="848" height="238" rx="16" fill="url(#bgGrad)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Ambient glows -->
+    <rect x="0" y="0" width="850" height="240" fill="url(#glowEmerald)"/>
+    <rect x="0" y="0" width="850" height="240" fill="url(#glowCyan)"/>
+
+    <!-- Subtle financial grid -->
+    <g stroke="#1e293b" stroke-width="1" stroke-opacity="0.55">
+      <line x1="0" y1="60" x2="850" y2="60" stroke-dasharray="4 6"/>
+      <line x1="0" y1="120" x2="850" y2="120" stroke-dasharray="4 6"/>
+      <line x1="0" y1="180" x2="850" y2="180" stroke-dasharray="4 6"/>
+      <line x1="170" y1="0" x2="170" y2="240" stroke-dasharray="4 6"/>
+      <line x1="340" y1="0" x2="340" y2="240" stroke-dasharray="4 6"/>
+      <line x1="510" y1="0" x2="510" y2="240" stroke-dasharray="4 6"/>
+      <line x1="680" y1="0" x2="680" y2="240" stroke-dasharray="4 6"/>
+    </g>
+
+    <!-- Floating fintech/dev tags -->
+    <g class="mono" font-size="11" font-weight="600" fill="#64748b">
+      <text x="530" y="72" class="tag-1">YTM 21.4%</text>
+      <text x="645" y="96" class="tag-2">MOEX</text>
+      <text x="742" y="64" class="tag-3">RUST</text>
+      <text x="580" y="138" class="tag-4">LOCAL-FIRST</text>
+      <text x="712" y="128" class="tag-5">PYTHON</text>
+      <text x="778" y="102" class="tag-6">AAA</text>
+    </g>
+
+    <!-- Area under curve -->
+    <path d="M 0,214 C 65,204 115,212 175,186 C 235,160 280,174 345,148 C 410,122 455,140 525,112 C 595,84 650,96 725,68 C 775,50 815,44 850,36 L 850,240 L 0,240 Z"
+          fill="url(#areaGrad)"/>
+
+    <!-- Animated neon curve -->
+    <path id="equityPath" class="curve-draw"
+          d="M 0,214 C 65,204 115,212 175,186 C 235,160 280,174 345,148 C 410,122 455,140 525,112 C 595,84 650,96 725,68 C 775,50 815,44 850,36"
+          fill="none" stroke="url(#lineGrad)" stroke-width="2.6" filter="url(#neonGlow)" stroke-linecap="round"/>
+
+    <!-- Moving glowing dot along the curve -->
+    <circle r="4.5" fill="#34d399" filter="url(#neonGlow)">
+      <animateMotion dur="7s" repeatCount="indefinite"
+        path="M 0,214 C 65,204 115,212 175,186 C 235,160 280,174 345,148 C 410,122 455,140 525,112 C 595,84 650,96 725,68 C 775,50 815,44 850,36"/>
+    </circle>
+
+    <!-- Top-right live status pill -->
+    <g transform="translate(572, 22)">
+      <rect x="0" y="0" width="252" height="28" rx="14" fill="#0f172a" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="18" cy="14" r="4" fill="#10b981" class="dot-ring"/>
+      <circle cx="18" cy="14" r="4" fill="#10b981" class="dot-core"/>
+      <text x="31" y="18" class="mono" font-size="11" font-weight="600" fill="#a7f3d0" letter-spacing="0.6">ONLINE · BUILDING TANALYTIC</text>
+    </g>
+
+    <!-- Main title + blinking cursor -->
+    <text x="46" y="106" class="sans" font-size="52" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1">Kos5o4ka<tspan class="cursor" fill="#10b981">_</tspan></text>
+
+    <!-- Tagline -->
+    <text x="48" y="142" class="sans" font-size="16" font-weight="500" fill="#cbd5e1">
+      Fintech &amp; Local-First Engineering · Аналитика для частного инвестора
+    </text>
+
+    <!-- Sub-metrics pills -->
+    <g transform="translate(48, 166)" class="mono" font-size="11.5" font-weight="600">
+      <rect x="0" y="0" width="124" height="26" rx="7" fill="#0f172a" stroke="#1e293b"/>
+      <text x="12" y="17" fill="#34d399">● ZERO CLOUD</text>
+
+      <rect x="134" y="0" width="144" height="26" rx="7" fill="#0f172a" stroke="#1e293b"/>
+      <text x="146" y="17" fill="#38bdf8">◆ QUANT &amp; BONDS</text>
+
+      <rect x="288" y="0" width="148" height="26" rx="7" fill="#0f172a" stroke="#1e293b"/>
+      <text x="300" y="17" fill="#fbbf24">▲ RUST + PYTHON</text>
+    </g>
+  </g>
+</svg>

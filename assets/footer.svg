@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 90" width="850" height="90" role="img" aria-label="Kos5o4ka Footer">
+  <defs>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.18"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="850" height="90" rx="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <g>
+      <path d="M 0,48 C 140,22 280,74 425,48 C 570,22 710,74 850,48 C 990,22 1130,74 1275,48 C 1420,22 1560,74 1700,48 L 1700,90 L 0,90 Z"
+            fill="url(#wave1)">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-850 0" dur="10s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g>
+      <path d="M 0,58 C 140,78 280,36 425,58 C 570,78 710,36 850,58 C 990,78 1130,36 1275,58 C 1420,78 1560,36 1700,58 L 1700,90 L 0,90 Z"
+            fill="url(#wave2)">
+        <animateTransform attributeName="transform" type="translate" from="-850 0" to="0 0" dur="14s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <text x="425" y="72" text-anchor="middle" class="mono" font-size="11.5" fill="#94a3b8">
+      Kos5o4ka · Local-first fintech engineering · Не является инвестиционной рекомендацией
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 215" width="850" height="215" role="img" aria-label="Kos5o4ka Core Domains and Engineering Principles">
+  <defs>
+    <linearGradient id="matBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#0d1422"/>
+    </linearGradient>
+    <linearGradient id="barFill1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="barFill2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="barFill3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="matClip">
+      <rect x="1" y="1" width="848" height="213" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace; }
+      @keyframes grow1 { from { width: 0; } to { width: 396px; } }
+      @keyframes grow2 { from { width: 0; } to { width: 374px; } }
+      @keyframes grow3 { from { width: 0; } to { width: 344px; } }
+      @keyframes grow4 { from { width: 0; } to { width: 362px; } }
+      @keyframes grow5 { from { width: 0; } to { width: 354px; } }
+      .b1 { animation: grow1 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      .b2 { animation: grow2 1.5s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards; width: 0; }
+      .b3 { animation: grow3 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards; width: 0; }
+      .b4 { animation: grow4 1.5s cubic-bezier(0.22, 1, 0.36, 1) 0.45s forwards; width: 0; }
+      .b5 { animation: grow5 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.6s forwards; width: 0; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="848" height="213" rx="16" fill="url(#matBg)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <g clip-path="url(#matClip)">
+    <!-- Left Column: Core Domains -->
+    <g transform="translate(28, 26)">
+      <text x="0" y="10" class="mono" font-size="11" font-weight="700" fill="#64748b" letter-spacing="1">CORE DOMAINS</text>
+
+      <!-- Row 1 -->
+      <g transform="translate(0, 26)">
+        <text x="0" y="10" class="sans" font-size="12" font-weight="600" fill="#e2e8f0">Python &amp; Data Engineering</text>
+        <text x="424" y="10" text-anchor="end" class="mono" font-size="11" fill="#34d399">94%</text>
+        <rect x="0" y="16" width="424" height="6" rx="3" fill="#1e293b"/>
+        <rect x="0" y="16" height="6" rx="3" fill="url(#barFill1)" class="b1"/>
+      </g>
+
+      <!-- Row 2 -->
+      <g transform="translate(0, 58)">
+        <text x="0" y="10" class="sans" font-size="12" font-weight="600" fill="#e2e8f0">Fintech &amp; Quant Analytics</text>
+        <text x="424" y="10" text-anchor="end" class="mono" font-size="11" fill="#22d3ee">89%</text>
+        <rect x="0" y="16" width="424" height="6" rx="3" fill="#1e293b"/>
+        <rect x="0" y="16" height="6" rx="3" fill="url(#barFill2)" class="b2"/>
+      </g>
+
+      <!-- Row 3 -->
+      <g transform="translate(0, 90)">
+        <text x="0" y="10" class="sans" font-size="12" font-weight="600" fill="#e2e8f0">Rust &amp; Desktop (Tauri)</text>
+        <text x="424" y="10" text-anchor="end" class="mono" font-size="11" fill="#fbbf24">82%</text>
+        <rect x="0" y="16" width="424" height="6" rx="3" fill="#1e293b"/>
+        <rect x="0" y="16" height="6" rx="3" fill="url(#barFill3)" class="b3"/>
+      </g>
+
+      <!-- Row 4 -->
+      <g transform="translate(0, 122)">
+        <text x="0" y="10" class="sans" font-size="12" font-weight="600" fill="#e2e8f0">Telegram Bots &amp; Automation</text>
+        <text x="424" y="10" text-anchor="end" class="mono" font-size="11" fill="#34d399">86%</text>
+        <rect x="0" y="16" width="424" height="6" rx="3" fill="#1e293b"/>
+        <rect x="0" y="16" height="6" rx="3" fill="url(#barFill1)" class="b4"/>
+      </g>
+
+      <!-- Row 5 -->
+      <g transform="translate(0, 154)">
+        <text x="0" y="10" class="sans" font-size="12" font-weight="600" fill="#e2e8f0">Web UI &amp; Local-First Systems</text>
+        <text x="424" y="10" text-anchor="end" class="mono" font-size="11" fill="#22d3ee">84%</text>
+        <rect x="0" y="16" width="424" height="6" rx="3" fill="#1e293b"/>
+        <rect x="0" y="16" height="6" rx="3" fill="url(#barFill2)" class="b5"/>
+      </g>
+    </g>
+
+    <!-- Traveling vertical shimmer across bars -->
+    <rect x="-80" y="45" width="70" height="150" fill="url(#shimmer)" opacity="0.4">
+      <animate attributeName="x" values="-80;520" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Divider line -->
+    <line x1="480" y1="24" x2="480" y2="191" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Right Column: Principles -->
+    <g transform="translate(504, 26)">
+      <text x="0" y="10" class="mono" font-size="11" font-weight="700" fill="#64748b" letter-spacing="1">ENGINEERING PRINCIPLES</text>
+
+      <!-- Card 1 -->
+      <g transform="translate(0, 24)">
+        <rect x="0" y="0" width="318" height="44" rx="10" fill="#0f172a" stroke="#1e293b"/>
+        <rect x="0" y="8" width="3" height="28" rx="1.5" fill="#10b981"/>
+        <text x="14" y="18" class="mono" font-size="11" font-weight="700" fill="#34d399">01 · LOCAL-FIRST</text>
+        <text x="14" y="34" class="sans" font-size="12" fill="#cbd5e1">Данные остаются у пользователя</text>
+      </g>
+
+      <!-- Card 2 -->
+      <g transform="translate(0, 76)">
+        <rect x="0" y="0" width="318" height="44" rx="10" fill="#0f172a" stroke="#1e293b"/>
+        <rect x="0" y="8" width="3" height="28" rx="1.5" fill="#06b6d4"/>
+        <text x="14" y="18" class="mono" font-size="11" font-weight="700" fill="#22d3ee">02 · NATIVE SPEED</text>
+        <text x="14" y="34" class="sans" font-size="12" fill="#cbd5e1">Быстрый отклик без лишнего жира</text>
+      </g>
+
+      <!-- Card 3 -->
+      <g transform="translate(0, 128)">
+        <rect x="0" y="0" width="318" height="44" rx="10" fill="#0f172a" stroke="#1e293b"/>
+        <rect x="0" y="8" width="3" height="28" rx="1.5" fill="#f59e0b"/>
+        <text x="14" y="18" class="mono" font-size="11" font-weight="700" fill="#fbbf24">03 · REAL UTILITY</text>
+        <text x="14" y="34" class="sans" font-size="12" fill="#cbd5e1">Решаю реальные задачи, а не пет-демо</text>
+      </g>
+    </g>
+  </g>
+</svg>

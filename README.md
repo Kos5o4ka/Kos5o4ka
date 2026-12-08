@@ -49,7 +49,7 @@
     <img src="https://img.shields.io/badge/Windows_10/11-.exe-0d1117?style=for-the-badge&logo=windows&logoColor=38bdf8&labelColor=111827&color=06b6d4" alt="Download Windows" />
   </a>
   <a href="https://github.com/Kos5o4ka/tinvest-analytics/releases">
-    <img src="https://img.shields.io/badge/Releases-v0.37-0d1117?style=for-the-badge&logo=github&logoColor=e2e8f0&labelColor=111827&color=334155" alt="Releases" />
+    <img src="https://img.shields.io/github/v/release/Kos5o4ka/tinvest-analytics?label=Releases&style=for-the-badge&logo=github&logoColor=e2e8f0&labelColor=111827&color=334155" alt="Releases" />
   </a>
   <a href="https://t.me/tanalyticbot">
     <img src="https://img.shields.io/badge/Telegram-@tanalyticbot-0d1117?style=for-the-badge&logo=telegram&logoColor=38bdf8&labelColor=111827&color=0284c7" alt="Telegram Bot" />
